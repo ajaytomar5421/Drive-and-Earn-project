@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Drive & Earn</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Drive & Earn</h1>
+    <p>Create trips, find trips, request seats</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Create a Trip (Driver)</h2>
+      <form id="tripForm">
+        <input placeholder="Driver name" name="driverName" required />
+        <input placeholder="From (city)" name="from" required />
+        <input placeholder="To (city)" name="to" required />
+        <input placeholder="Departure time" name="time" />
+        <input placeholder="Seats" name="seats" type="number" min="1" value="1" />
+        <input placeholder="Reward (₹)" name="reward" type="number" min="0" value="0" />
+        <button type="submit">Create Trip</button>
+      </form>
+      <div id="createResult"></div>
+    </section>
+
+    <section class="card">
+      <h2>Find Trips</h2>
+      <form id="searchForm">
+        <input placeholder="From (city)" name="from" />
+        <input placeholder="To (city)" name="to" />
+        <button type="submit">Search</button>
+      </form>
+      <div id="tripsList"></div>
+    </section>
+
+    <section class="card">
+      <h2>Driver: View Requests</h2>
+      <input id="driverTripId" placeholder="Trip ID" />
+      <button id="loadRequests">Load Requests</button>
+      <div id="requestsList"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
